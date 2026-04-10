@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shoghlak</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Poppins';
+  background:#f8fafc;
+}
+
+/* NAVBAR */
+header{
+  position:fixed;
+  width:100%;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  padding:15px 60px;
+  background:white;
+  box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+.logo{
+  font-size:24px;
+  font-weight:bold;
+  color:#7c3aed;
+  font-style:italic;
+}
+
+nav a{
+  margin:10px;
+  text-decoration:none;
+  color:#444;
+  font-style:italic;
+  position:relative;
+}
+
+/* Hover Effect */
+nav a::after{
+  content:'';
+  position:absolute;
+  width:0%;
+  height:2px;
+  background:#ec4899;
+  bottom:-5px;
+  left:0;
+  transition:0.3s;
+}
+
+nav a:hover::after{
+  width:100%;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:120px 80px;
+  background:linear-gradient(135deg,#fdf2f8,#eef2ff);
+}
+
+.hero h1{
+  font-size:45px;
+  color:#4c1d95;
+  font-style:italic;
+}
+
+.hero p{
+  margin-top:10px;
+  color:#555;
+  line-height:1.6;
+}
+
+.hero img{
+  width:380px;
+}
+
+/* BUTTON */
+.btn{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:10px;
+  background:#7c3aed;
+  color:white;
+  cursor:pointer;
+}
+
+/* SECTION */
+section{
+  padding:80px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  color:#1e293b;
+  font-style:italic;
+}
+
+/* CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  margin-left:40px; /* تحريك لليمين */
+}
+
+.card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+.card h3{
+  color:#7c3aed;
+}
+
+.card p{
+  color:#555;
+  font-size:14px;
+}
+
+/* SIGN IN */
+.signin{
+  display:flex;
+  align-items:center;
+  gap:40px;
+}
+
+.signin img{
+  width:350px;
+}
+
+.login-box{
+  width:300px;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Shoghlak</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#jobs">Jobs</a>
+    <a href="#companies">Companies</a>
+    <a href="#signin">Sign In</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div>
+    <h1>Find Your Dream Career</h1>
+    <p>Shoghlak helps you learn skills and find jobs easily.</p>
+    <button class="btn">Start Now</button>
+  </div>
+  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png">
+</section>
+
+<!-- COURSES -->
+<section id="courses">
+  <h2>Courses</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+      <div class="card-content">
+        <h3>Programming</h3>
+        <p>Learn coding and build apps.</p>
+        <button class="btn">Start</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72">
+      <div class="card-content">
+        <h3>Marketing</h3>
+        <p>Grow businesses online.</p>
+        <button class="btn">Start</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- JOBS -->
+<section id="jobs">
+  <h2>Jobs</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+      <div class="card-content">
+        <h3>Frontend Developer</h3>
+        <p>Work on modern web apps.</p>
+        <button class="btn">Apply</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df">
+      <div class="card-content">
+        <h3>UI/UX Designer</h3>
+        <p>Design beautiful interfaces.</p>
+        <button class="btn">Apply</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- COMPANIES -->
+<section id="companies">
+  <h2>Companies</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+      <div class="card-content">
+        <h3>Google</h3>
+        <p>Hiring in tech fields.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+      <div class="card-content">
+        <h3>Amazon</h3>
+        <p>Work in logistics and cloud.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SIGN IN -->
+<section id="signin">
+  <h2>Sign In</h2>
+
+  <div class="signin">
+    <img src="https://cdn-icons-png.flaticon.com/512/295/295128.png">
+
+    <div class="login-box">
+      <input placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button class="btn">Login</button>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>
